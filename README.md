@@ -4,9 +4,6 @@
 
 # 考核
 - Homework 30%: 3 times, and each time 10%. 
-[x] HW1 ddl11.8
-[x] HW2 ddl12.8
-[] HW3 ddl12.27
 - Project 20%: 2 or 3 people for one group ——3D Gaussian Splatting on Mobile Devices (<=3 groups)
 https://cslinzhang.github.io/home/CV/Projects/Mobile3DGS.htm
 第16周pre，ppt不超过10页
