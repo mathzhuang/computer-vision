@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+q3/input/
+q3/calibration/
+q3/result/
+q4/source/
+q4/dataset/
+q4/runs/
+q4/result/
+verification/
+*.pt

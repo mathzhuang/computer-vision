@@ -1,0 +1,4 @@
+{
+  "description": "Example measured planar points in mm; replace with your actual physical measurements before select.",
+  "world_points_mm": [[0, 0], [160, 0], [160, 100], [0, 100]]
+}

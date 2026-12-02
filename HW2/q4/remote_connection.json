@@ -1,0 +1,16 @@
+{
+  "host": "i-2.gpushare.com",
+  "port": 59133,
+  "username": "root",
+  "key_file": "C:\\Users\\zhuang\\.ssh\\hw2_gpushare_ed25519",
+  "known_hosts_file": "C:\\Users\\zhuang\\.ssh\\hw2_gpushare_known_hosts",
+  "directory": "/root/HW2",
+  "status_file": "/root/HW2/q4/remote_job/status.json",
+  "deployment_status_file": "/root/HW2/q4/remote_job/deployment_status.json",
+  "automatic_shutdown": true,
+  "shutdown_delay_seconds": 300,
+  "batch": 32,
+  "workers": 8,
+  "epochs_max": 100,
+  "artifact_directory": "/root/HW2/q4/archives"
+}
